@@ -1,40 +1,48 @@
-## Create Aptos Dapp Boilerplate Template
+# Decentralized Freelance Marketplace
 
-The Boilerplate template provides a starter dapp with all necessary dapp infrastructure and a simple wallet info implementation, transfer APT and a simple message board functionality to send and read a message on chain.
+A decentralized freelance platform built on the **Aptos blockchain** that connects freelancers and clients, enabling milestone-based projects with **automated and secure payments** through smart contracts.
 
-## Read the Boilerplate template docs
+---
 
-To get started with the Boilerplate template and learn more about the template functionality and usage, head over to the [Boilerplate template docs](https://learn.aptoslabs.com/en/dapp-templates/boilerplate-template)
+## Problem
+Traditional freelance platforms often charge high fees and lack trust mechanisms for payment and quality assurance. Freelancers and clients face challenges such as delayed payments and disputes.
 
-## The Boilerplate template provides:
+---
 
-- **Folder structure** - A pre-made dapp folder structure with a `frontend` and `contract` folders.
-- **Dapp infrastructure** - All required dependencies a dapp needs to start building on the Aptos network.
-- **Wallet Info implementation** - Pre-made `WalletInfo` components to demonstrate how one can use to read a connected Wallet info.
-- **Transfer APT implementation** - Pre-made `transfer` components to send APT to an address.
-- **Message board functionality implementation** - Pre-made `message` components to send and read a message on chain
+## Solution
+This platform leverages blockchain technology to provide:
+- **Transparent milestone management** – payments are released automatically when milestones are completed.
+- **Trustless transactions** – no intermediaries or platform fees.
+- **Reputation tracking** – verifiable feedback for freelancers and clients.
+- **NFT-based proofs** – "proof of completion" for work delivered.
+- **Dispute resolution** – stake-based system for fair and transparent resolution.
 
-## What tools the template uses?
+---
 
-- React framework
-- Vite development tool
-- shadcn/ui + tailwind for styling
-- Aptos TS SDK
-- Aptos Wallet Adapter
-- Node based Move commands
-- [Vite-pwa](https://vite-pwa-org.netlify.app/)
+## Why Aptos
+- **High scalability** and **low fees** enable fast and cost-efficient transactions.
+- Smart contracts automate project conditions and payments, reducing manual overhead.
+- Reliable on-chain data ensures trust and transparency.
 
-## What Move commands are available?
+---
 
-The tool utilizes [aptos-cli npm package](https://github.com/aptos-labs/aptos-cli) that lets us run Aptos CLI in a Node environment.
+## Features
+- Reputation system built on blockchain for transparent feedback.
+- NFT-based work proofs for milestone completion.
+- Stake tokens for fair dispute resolution.
 
-Some commands are built-in the template and can be ran as a npm script, for example:
+---
 
-- `npm run move:publish` - a command to publish the Move contract
-- `npm run move:test` - a command to run Move unit tests
-- `npm run move:compile` - a command to compile the Move contract
-- `npm run move:upgrade` - a command to upgrade the Move contract
-- `npm run dev` - a command to run the frontend locally
-- `npm run deploy` - a command to deploy the dapp to Vercel
+## Tech Stack
+- **Blockchain:** Aptos
+- **Frontend:** React, TypeScript, Vite
+- **Wallet Integration:** Aptos Wallet Adapter, Surf Wallet
+- **Smart Contracts:** Move language
 
-For all other available CLI commands, can run `npx aptos` and see a list of all available commands.
+---
+
+## Getting Started
+1. Clone the repository.
+2. Install dependencies:  
+   ```bash
+   npm install
