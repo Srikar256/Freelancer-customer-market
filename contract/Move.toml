@@ -1,0 +1,16 @@
+[package]
+name = "freelance_dapp"
+version = "1.0.0"
+authors = []
+
+[addresses]
+freelance="0xd54d98897ca3e45f4c41e8f0dd572b413c59fb35f73b13ad59657b8026ab013a"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
